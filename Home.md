@@ -29,7 +29,21 @@ Click on it to see the details weather condition.
 By default the API will return the unit base on the location. 
 If you always want Degrees Celsius, you should select the Internal Units, eg: si.
 
-*     us: The default, as outlined above.
+*     us: American measure.
+ *     summary: A human-readable text summary of in miles or in degrees Fahrenheit
+ *     nearestStormDistance: in miles
+ *     precipIntensity: in inches of liquid water per hour
+ *     precipIntensityMax, and precipIntensityMaxTime : in inches of liquid water per hour.
+ *     precipAccumulation: in inches.
+ *     temperature: the temperature at the given time in degrees Fahrenheit.
+    temperatureMin, temperatureMinTime, temperatureMax, and temperatureMaxTime (only defined on daily data points): numerical values representing the minimum and maximumum temperatures (and the UNIX times at which they occur) on the given day in degrees Fahrenheit.
+ *     apparentTemperature: in degrees Fahrenheit.
+ *     apparentTemperatureMin, apparentTemperatureMinTime, apparentTemperatureMax, and apparentTemperatureMaxTime: in degrees Fahrenheit.
+ *     dewPoint: in degrees Fahrenheit.
+ *     windSpeed: in miles per hour.
+ *     pressure: in millibars.
+ *     visibility: in miles, capped at 10 miles.
+ *     ozone: in Dobson units.
 *     si: Returns results in SI units. In particular, properties now have the following units:
  *     summary: Any summaries containing temperature or snow accumulation units will have their values in degrees Celsius or in centimeters (respectively).
  *     nearestStormDistance: Kilometers.
