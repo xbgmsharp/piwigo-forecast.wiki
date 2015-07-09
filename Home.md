@@ -73,6 +73,18 @@ If you don't have a Forecast.io API KEY, you should use the [proxy](https://gith
 This is mainly to hide my API key and to avoid the limit requests set by the forecast.io API, eg: 1000 per day free.
 You can register for API Key for free, https://developer.forecast.io/
 
+
+## Keywords panel 
+
+To use this feature you need the [tag_groups plugin](http://piwigo.org/ext/extension_view.php?eid=781) to be activate.
+
+**Tag name group**
+
+By default, it is "weather". It will create tags like: "weather:rain" or "weather:clear-day".
+
+Tag can be one of the following values: clear-day, clear-night, rain, snow, sleet, wind, fog, cloudy, partly-cloudy-day, or partly-cloudy-night.
+It is base on the icon return by the weather condition.
+
 ## Translation
 You can help by translating the plugin in your language. Thanks to the contributors.
 It is available via the [translate tool](http://piwigo.org/translate/project.php?project=forecast)
