@@ -36,7 +36,7 @@ If you always want Degrees Celsius, you should select the Internal Units, eg: si
  *     precipIntensityMax, and precipIntensityMaxTime : in inches of liquid water per hour.
  *     precipAccumulation: in inches.
  *     temperature: the temperature at the given time in degrees Fahrenheit.
-    temperatureMin, temperatureMinTime, temperatureMax, and temperatureMaxTime (only defined on daily data points): numerical values representing the minimum and maximumum temperatures (and the UNIX times at which they occur) on the given day in degrees Fahrenheit.
+ *     temperatureMin, temperatureMinTime, temperatureMax, and temperatureMaxTime: in degrees Fahrenheit.
  *     apparentTemperature: in degrees Fahrenheit.
  *     apparentTemperatureMin, apparentTemperatureMinTime, apparentTemperatureMax, and apparentTemperatureMaxTime: in degrees Fahrenheit.
  *     dewPoint: in degrees Fahrenheit.
