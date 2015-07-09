@@ -6,6 +6,15 @@ Feel free to edit it and contribute.
 
 This [plugin](http://piwigo.org/ext/extension_view.php?eid=795) integrate Forecat.io on your web gallery [Piwigo](http://piwigo.org).
 
+## Weather view
+
+![Sample Weather1](https://github.com/xbgmsharp/piwigo-forecast/wiki/weather1.png)
+
+Click on it to see the details weather condition.
+
+![Sample Weather2](https://github.com/xbgmsharp/piwigo-forecast/wiki/weather2.png)
+
+
 ## Configuration panel 
 
 **Add weather before**
@@ -14,15 +23,6 @@ Make sure that the position you choose for the map is set in 'Display' options t
 Configuration -> Options -> Display
 
 For example the 'Who can see this photo' option is only available to Admin, so choosing this will make the map invisible to everyone but Admin, and choosing something like 'Date Taken' will hide the map for any photos where there is no 'Date taken' in the Metadata (eg photos stripped of Metadata by software) and one is not set in Batch Manager.
-
-Then adapt to your need the layout of the map.
-
-![Sample Weather1](https://github.com/xbgmsharp/piwigo-forecast/wiki/weather1.png)
-
-Click on it to see the details weather condition.
-
-![Sample Weather2](https://github.com/xbgmsharp/piwigo-forecast/wiki/weather2.png)
-
 
 **Unit**
 
