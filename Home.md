@@ -8,12 +8,17 @@ This [plugin](http://piwigo.org/ext/extension_view.php?eid=795) integrate Foreca
 
 ## Weather view
 
+### Graphical mode
+
 ![Sample Weather1](https://github.com/xbgmsharp/piwigo-forecast/wiki/weather1.png)
 
 Click on it to see the details weather condition.
 
 ![Sample Weather2](https://github.com/xbgmsharp/piwigo-forecast/wiki/weather2.png)
 
+### Text mode
+
+![Sample Weather3](https://github.com/xbgmsharp/piwigo-forecast/wiki/weather3.png)
 
 ## Configuration panel 
 
