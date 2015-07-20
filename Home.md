@@ -85,7 +85,7 @@ To use this feature you need the [tag_groups plugin](http://piwigo.org/ext/exten
 
 **Tag name group**
 
-By default, it is "weather". It will create tags like: "weather:rain" or "weather:clear-day".
+By default, it is ``weather``. It will create tags like: ``weather:rain`` or ``weather:clear-day``.
 
 Tag can be one of the following values: clear-day, clear-night, rain, snow, sleet, wind, fog, cloudy, partly-cloudy-day, or partly-cloudy-night.
 It is base on the icon return by the weather condition.
