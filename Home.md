@@ -89,6 +89,8 @@ By default, it is ``weather``. It will create tags like: ``weather:rain`` or ``w
 Tag can be one of the following values: ``clear-day``, ``clear-night``, ``rain``, ``snow``, ``sleet``, ``wind``, ``fog``, ``cloudy``, ``partly-cloudy-day``, or ``partly-cloudy-night``.
 It is base on the icon field return by the weather condition from forecast.io
 
+The puglin only allow to create the tags/keywords. In order to manage (delete/edit) the tags/keywords, you need to use the keywords feature: Photos -> keywords
+
 ## Translation
 You can help by translating the plugin in your language. Thanks to the contributors.
 It is available via the [translate tool](http://piwigo.org/translate/project.php?project=forecast)
